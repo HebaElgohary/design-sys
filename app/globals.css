@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import '../src/styles/variables.css';
+
+
+/* base layer */
+@layer base{
+html{
+  font-family: var(--font-poppins);
+  color:var(--color-text-main);
+  background-color: var(--color-bg-main);
+  scroll-behavior: smooth;
+}
+
+}
+
+/* utilities layer */
+@layer utilities{
+  .ds-bg-primary{
+    background-color: var(--color-primary);
+  }
+    .ds-bg-primary-200{
+    background-color: var(--color-primary200);
+  }  .ds-bg-primary-300{
+    background-color: var(--color-primary-300);
+  }
+    .ds-bg-primary-400{
+    background-color: var(--color-primary-400);
+  }
+    .ds-bg-secondary{
+    background-color: var(--color-secondary);
+  }
+    .ds-bg-main{
+    background-color: var(--color-bg-main);
+  }
+    .ds-bg-alt{
+    background-color: var(--color-bg-alt);
+  }
+    .ds-bg-form{
+    background-color: var(--color-bg-form);
+  }
+  /*-------------- Text ---------------------- */
+  .ds-text-primary{
+    color:var(color-text-primary) ;
+  }
+ .ds-text-primary{
+    color:var(color-text-primary) ;
+  } .ds-text-main{
+    color:var(color-text-main) ;
+  }
+   .ds-text-secondary{
+    color:var(color-text-secondary) ;
+  }
+   .ds-text-disabled{
+    color:var(color-text-disabled) ;
+  }
+
+
+  /* ------------ Shadows ---------------- */
+.ds-shadow-sm{
+  box-shadow: var(--shadow-sm);
+}.ds-shadow-md{
+  box-shadow: var(--shadow-md);
+}.ds-shadow-lg{
+  box-shadow: var(--shadow-lg);
+
+}
+
+/*-------------- typography ---------------*/
+.ds-text-xs{
+  font-size: var(--text-xs);
+}
+.ds-text-sm{
+  font-size: var(--text-sm);
+}.ds-text-md{
+  font-size: var(--text-md);
+}.ds-text-lg{
+  font-size: var(--text-lg);
+}
+.ds-text-xl{
+  font-size: var(--text-xl);
+}
+.ds-font-poppins{
+  font-family: var(--font-poppins);
+}
+
+
+
+}
